@@ -24,7 +24,7 @@
 
 ## 📌 ABOUT ME
 
-> Hey, hope you're doing well! I'm Fezan, an AI engineer whose primary hobby is building things and  token eating (once burned 312M+ tokens in a single 4-hour sprint). Always open to collaborating on research papers, interesting projects, or wild ideas. Drop me an email or text anytime.
+> Hey, hope you're doing well! I'm Fezan, an AI engineer whose primary hobby is building things and  token eating (once burned 1B+ tokens in a single day — 547M of them in one 4-hour sprint). Always open to collaborating on research papers, interesting projects, or wild ideas. Drop me an email or text anytime.
 
 - 🎓 **Education**: Bachelor of Computer Science @ [Lahore Garrison University](https://lgu.edu.pk/)
 - 🔬 **Core Research**: Medical imaging pipelines (classification, segmentation, foundation models) and agentic workflows.
