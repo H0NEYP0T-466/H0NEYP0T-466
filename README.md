@@ -58,7 +58,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </div>
 
@@ -103,7 +102,7 @@ Lightweight from-scratch reimplementation of OpenAI's GPT-2 (124M) with real-tim
 
 Hybrid vision transformer and convolutional network for joint multi-class diagnosis and lesion segmentation.
 - **Tech:** PyTorch, ViT, U-Net, Medical Imaging
-- **Benchmark:** 99.26% test accuracy across 90,000+ medical images (Shipped)
+- **Benchmark:** 99.29% ViT / 99.24% EffNetV2-B2 on a fingerprinted 2,100-image split of 20,992 deduplicated MRIs — plus a measured preprocessing domain-shift study (Shipped)
 
 </td>
 <td width="50%" valign="top">
@@ -114,7 +113,7 @@ Hybrid vision transformer and convolutional network for joint multi-class diagno
 
 Self-supervised vision foundation model fine-tuned on dermatoscopic image benchmarks.
 - **Tech:** PyTorch, DINOv2, Computer Vision
-- **Benchmark:** SOTA F1 Macro 0.7139 on ISIC 2019 (Beat official leaderboard)
+- **Benchmark:** F1-Macro 0.7139 (validation) · 0.5019 on the official ISIC 2019 test set — full test-set evaluation in the repo
 
 </td>
 </tr>
@@ -125,6 +124,17 @@ Self-supervised vision foundation model fine-tuned on dermatoscopic image benchm
 <div align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
 </div>
+
+---
+
+## 🆕 RECENT BUILDS
+
+- [**Seg2Sim**](https://github.com/H0NEYP0T-466/seg2sim) — turn photos into interactive 2D physics scenes and textured 3D models (SAM, Matter.js, Three.js) · [live demo](https://h0neyp0t-466.github.io/seg2sim/)
+- [**AGON**](https://github.com/H0NEYP0T-466/AGON) — deep RL benchmark: RNN vs LSTM vs Transformer across four playable games, PPO training, interactive replays
+- [**HARUSPEX**](https://github.com/H0NEYP0T-466/haruspex) — explainable AI for zero-day malware detection: SHAP/LIME explanations correlated with PE forensic evidence
+- [**Larping**](https://github.com/H0NEYP0T-466/Larping) — explore Obsidian vaults with hand gestures: animated knowledge graphs, markdown, offline voice dictation
+- [**LumaWeave**](https://github.com/H0NEYP0T-466/LumaWeave) — draw with light using your hands: real-time webcam hand tracking in the browser · [live demo](https://h0neyp0t-466.github.io/LumaWeave/)
+- [**SolarSync**](https://github.com/H0NEYP0T-466/SolarSync) — IoT home energy simulator: ESP32-S3 firmware in QEMU, FastAPI + React dashboard for solar/battery/WAPDA switching
 
 ---
 
