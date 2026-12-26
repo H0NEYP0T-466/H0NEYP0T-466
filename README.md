@@ -36,25 +36,36 @@
 
 <div align="center">
 
-### 🤖 Machine Learning & Deep Learning
+### 🧠 Deep Learning & Computer Vision
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![ML/DL](https://img.shields.io/badge/ML%20%2F%20Deep%20Learning-111827?style=for-the-badge)
-![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-0052CC?style=for-the-badge&logo=elastic&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5155C8?style=for-the-badge)
+![SAM](https://img.shields.io/badge/SAM-006B75?style=for-the-badge)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-007D8B?style=for-the-badge)
+![PPO](https://img.shields.io/badge/PPO-7842B8?style=for-the-badge)
+
+### 🤖 Language Models & Agents
+![Transformers](https://img.shields.io/badge/Transformers-A15C00?style=for-the-badge)
 ![LoRA / QLoRA](https://img.shields.io/badge/LoRA%20%2F%20QLoRA-8A2BE2?style=for-the-badge&logo=huggingface&logoColor=white)
+![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-0052CC?style=for-the-badge&logo=elastic&logoColor=white)
 ![Local LLMs](https://img.shields.io/badge/Local_LLMs-FF6F00?style=for-the-badge&logo=meta&logoColor=white)
 ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-7C3AED?style=for-the-badge&logo=probot&logoColor=white)
 
-### 🌐 Full-Stack (MERN + FastAPI)
+### 🌐 Full-Stack & Interactive Graphics
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-161B22?style=for-the-badge)
+![Matter.js](https://img.shields.io/badge/Matter.js-B43750?style=for-the-badge)
 
-### ☁️ Cloud & Infrastructure
+### ⚙️ Systems, Parallel Computing & Cloud
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-508000?style=for-the-badge)
+![MPI](https://img.shields.io/badge/MPI-225BA3?style=for-the-badge)
+![QEMU](https://img.shields.io/badge/QEMU-C24C00?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -71,55 +82,95 @@
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="20"/> OpenMed (AI Hospital)
+### <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="20"/> [BTSC-UNet-ViT](https://github.com/H0NEYP0T-466/BTSC-UNet-ViT)
 
-**Multi-Organ Disease Classification & Segmentation**
+**Brain MRI classification & segmentation**
 
-Full-stack clinical diagnostic system supporting 10+ organ systems for classification and segmentation.
-- **Tech:** PyTorch, FastAPI, React, TypeScript, Three.js
-- **Assistive:** Prompt-based interactive segmentation, automated report generation, AI diagnostic assistant, 3D anatomical organ models
+Compare two classifiers on the same 2,100 held-out MRIs and two segmentation models on tumor masks.
+
+ViT accuracy fell from **99.29% to 95.14%** after preprocessing.
+
+**Tech** · PyTorch, ViT, EfficientNetV2, U-Net++
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="20"/> GPT-2
+### <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="20"/> [OpenMed (AI Hospital)](https://github.com/H0NEYP0T-466/OpenMed)
 
-**From-Scratch Transformer Architecture & Engine**
+**Multi-organ medical imaging**
 
-Lightweight from-scratch reimplementation of OpenAI's GPT-2 (124M) with real-time text streaming.
-- **Tech:** PyTorch, FastAPI, React, TypeScript, Transformers
-- **Features:** Causal self-attention, BPE tokenization, FastAPI streaming backend, interactive React inference UI
+My final-year project brings classification and segmentation into one platform. Current work covers brain and lung imaging.
+
+**In development** · Planned tools include report generation and 3D visualization.
+
+**Tech** · PyTorch, FastAPI, React, Three.js
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="20"/> BTSC-UNet-ViT
+### <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="20"/> [GPT-2](https://github.com/H0NEYP0T-466/GPT-2)
 
-**Brain Tumor Classification & Segmentation**
+**A transformer from scratch**
 
-Hybrid vision transformer and convolutional network for joint multi-class diagnosis and lesion segmentation.
-- **Tech:** PyTorch, ViT, U-Net, Medical Imaging
-- **Benchmark:** 99.29% ViT / 99.24% EffNetV2-B2 on a fingerprinted 2,100-image split of 20,992 deduplicated MRIs — plus a measured preprocessing domain-shift study (Shipped)
+I implemented the 124M-parameter architecture with causal self-attention and a browser interface for streaming text.
+
+Train your own checkpoint or load the official GPT-2 weights.
+
+**Tech** · PyTorch, FastAPI, React, TypeScript
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="20"/> DINOv2-ISIC
+### <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="20"/> [AGON](https://github.com/H0NEYP0T-466/AGON)
 
-**Dermoscopic Skin Lesion Benchmark**
+**Memory in reinforcement learning**
 
-Self-supervised vision foundation model fine-tuned on dermatoscopic image benchmarks.
-- **Tech:** PyTorch, DINOv2, Computer Vision
-- **Benchmark:** F1-Macro 0.7139 (validation) · 0.5019 on the official ISIC 2019 test set — full test-set evaluation in the repo
+Compare RNN, LSTM and Transformer policies across four playable games with CPU replays.
+
+On identical maps the Transformer caught **100/100** hiders with frame history and **8/100** with repeated frames.
+
+**Tech** · PPO, recurrent networks, Transformers
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="20"/> [Seg2Sim](https://github.com/H0NEYP0T-466/seg2sim)
+
+**From photos to physics**
+
+Pick an object in a photo, turn on gravity and watch it fall. Explore the same scene as a textured 3D model.
+
+[Open the sandbox](https://h0neyp0t-466.github.io/seg2sim/) · [Watch the demo](https://h0neyp0t-466.github.io/seg2sim/demo.mp4)
+
+**Tech** · SAM, Matter.js, Three.js
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="20"/> [Dr. Document](https://github.com/H0NEYP0T-466/Dr.Document)
+
+**Multi-agent documentation**
+
+Agents read source files, draft README sections and review them individually before a final pass over the whole document.
+
+Follow each agent’s progress in real time.
+
+**Tech** · React, TypeScript, WebSockets
 
 </td>
 </tr>
 </table>
 
 </div>
+
+### 🔬 More benchmarks
+
+- [**DINOv2-ISIC**](https://github.com/H0NEYP0T-466/Dinov2-ISIC) — Skin lesion classification. Macro F1 reached **≈0.714** on validation and **0.5019** on the official 8,238-image ISIC 2019 test set.
+- [**HARUSPEX**](https://github.com/H0NEYP0T-466/haruspex) — Evaluate classifiers on malware families withheld from training and connect SHAP and LIME explanations to executable features.
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
@@ -129,12 +180,11 @@ Self-supervised vision foundation model fine-tuned on dermatoscopic image benchm
 
 ## 🆕 RECENT BUILDS
 
-- [**Seg2Sim**](https://github.com/H0NEYP0T-466/seg2sim) — turn photos into interactive 2D physics scenes and textured 3D models (SAM, Matter.js, Three.js) · [live demo](https://h0neyp0t-466.github.io/seg2sim/)
-- [**AGON**](https://github.com/H0NEYP0T-466/AGON) — deep RL benchmark: RNN vs LSTM vs Transformer across four playable games, PPO training, interactive replays
-- [**HARUSPEX**](https://github.com/H0NEYP0T-466/haruspex) — explainable AI for zero-day malware detection: SHAP/LIME explanations correlated with PE forensic evidence
-- [**Larping**](https://github.com/H0NEYP0T-466/Larping) — explore Obsidian vaults with hand gestures: animated knowledge graphs, markdown, offline voice dictation
-- [**LumaWeave**](https://github.com/H0NEYP0T-466/LumaWeave) — draw with light using your hands: real-time webcam hand tracking in the browser · [live demo](https://h0neyp0t-466.github.io/LumaWeave/)
-- [**SolarSync**](https://github.com/H0NEYP0T-466/SolarSync) — IoT home energy simulator: ESP32-S3 firmware in QEMU, FastAPI + React dashboard for solar/battery/WAPDA switching
+- [**Larping**](https://github.com/H0NEYP0T-466/Larping) — Pinch a star to open an Obsidian note, follow links through the graph and dictate offline.
+- [**LumaWeave**](https://github.com/H0NEYP0T-466/LumaWeave) — Draw light trails with both hands using your webcam. [Try it live](https://h0neyp0t-466.github.io/LumaWeave/)
+- [**SolarSync**](https://github.com/H0NEYP0T-466/SolarSync) — Run ESP32-S3 firmware in QEMU and monitor switching between solar, battery and grid power.
+
+**More systems projects** · [Roman Urdu compiler with a seven-stage visualizer](https://github.com/H0NEYP0T-466/URDU-CUSTOM-COMPILER) · [CUDA and MPI matrix multiplication benchmarks](https://github.com/H0NEYP0T-466/cuda-mpi-matmul-engine)
 
 ---
 
