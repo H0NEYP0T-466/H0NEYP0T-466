@@ -1,10 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=MUHAMMAD%20FEZAN&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=38"/>
-
-<h1>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=32&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&multiline=false&width=900&height=70&lines=AI+Systems+Engineer+%F0%9F%A4%96;Multi-Agent+Architect+%F0%9F%95%B8%EF%B8%8F;Full-Stack+Developer+%F0%9F%9A%80;Deep+Learning+Researcher+%F0%9F%A7%A0" alt="Typing SVG" />
-</h1>
+<h1><img width="100%" src="docs/assets/banner.svg" alt="Muhammad Fezan — AI Systems Engineer, Multi-Agent Architect, Full-Stack Developer and Deep Learning Researcher" /></h1>
 
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="600">
 
